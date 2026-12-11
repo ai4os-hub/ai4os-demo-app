@@ -146,3 +146,8 @@ GTAGS
 # Ignore files created by tox
 AUTHORS
 ChangeLog
+
+# Hub QA pipeline report artifacts (tox -e hub-ci, see tox.ini)
+# (*.log already covers flake8.log; listed for clarity)
+flake8.log
+bandit/
